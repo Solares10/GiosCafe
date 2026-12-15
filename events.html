@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events · Gio's Café</title>
+  <meta name="description" content="Karaoke nights, PaintNSip classes, toy drives and more at Gio's Café. Save your spot.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="index.html">Gio&rsquo;s Caf&eacute;</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu
+    </button>
+    <nav id="site-nav" class="nav-links" aria-label="Main">
+      <a href="menu.html">Menu</a><a href="events.html" aria-current="page">Events</a><a href="host.html">Host a Class</a><a href="story.html">Our Story</a><a href="partners.html">Partners</a><a href="index.html#visit">Visit</a>
+      <a class="btn btn-accent" data-order-link href="#">Order Online</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head bg-green">
+  <div class="wrap stack">
+    <span class="eyebrow">Events</span>
+    <h1>Something every month</h1>
+    <p class="lead">Karaoke, paint nights, toy drives, holiday kickoffs. Gio&rsquo;s is where the neighborhood shows up. Save your spot below.</p>
+  </div>
+</section>
+
+<section style="padding:28px 0">
+  <div class="wrap section-head" style="margin:0;align-items:center">
+    <h2 style="font-size:30px">December 2026</h2>
+    <div class="btn-row" role="group" aria-label="Filter events">
+      <button class="pill" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="pill" type="button" data-filter="music" aria-pressed="false">Music</button>
+      <button class="pill" type="button" data-filter="classes" aria-pressed="false">Classes</button>
+      <button class="pill" type="button" data-filter="kids" aria-pressed="false">Kids</button>
+      <button class="pill" type="button" data-filter="community" aria-pressed="false">Community</button>
+    </div>
+  </div>
+</section>
+
+<section style="padding-bottom:72px">
+  <div class="wrap split" data-type="music">
+    <div class="ph" role="img" aria-label="Karaoke night flyer or photo" style="aspect-ratio:680/460">Karaoke night flyer or photo</div>
+    <div class="stack">
+      <span class="eyebrow">Featured &middot; Dec 15 &middot; 6 PM</span>
+      <h2>Christmas Karaoke Night</h2>
+      <p class="lead">Grab a cafecito and the mic. Holiday classics, rancheras, and everything in between. All ages welcome.</p>
+      <div class="meta-list"><span>Where: Gio&rsquo;s Caf&eacute;, 4535 W. Century Blvd</span><span>Cost: Free</span><span>Spots left: [X] of [X]</span></div>
+      <div class="btn-row"><a class="btn btn-accent" href="#signup" data-event="karaoke">Sign up</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <h2 style="font-size:40px;margin-bottom:36px">Coming up</h2>
+    <div class="grid-3">
+      <article class="card" data-type="community kids">
+        <div class="ph" role="img" aria-label="Event photo">Event photo</div>
+        <div class="card-body">
+          <span class="card-date">All December</span>
+          <h3>Community Toy Drive</h3>
+          <p>Bring an unwrapped toy and get a free 12 oz coffee.</p>
+          <div class="card-actions"><span>Drop-off</span><a class="btn btn-primary" href="#signup" data-event="toy-drive">Sign up</a></div>
+        </div>
+      </article>
+      <article class="card" data-type="classes kids">
+        <div class="ph" role="img" aria-label="Event photo">Event photo</div>
+        <div class="card-body">
+          <span class="card-date">December &middot; Date TBD</span>
+          <h3>PaintNSip: Kids Edition</h3>
+          <p>A guided painting class for kids. Supplies included.</p>
+          <div class="card-actions"><span>$&mdash; per kid</span><a class="btn btn-primary" href="#signup" data-event="paintnsip-kids">Sign up</a></div>
+        </div>
+      </article>
+      <article class="card" data-type="classes">
+        <div class="ph" role="img" aria-label="Event photo">Event photo</div>
+        <div class="card-body">
+          <span class="card-date">December &middot; Date TBD</span>
+          <h3>PaintNSip: Cafecito Edition</h3>
+          <p>Paint, sip, and unwind with neighbors. Drink included.</p>
+          <div class="card-actions"><span>$&mdash; per seat</span><a class="btn btn-primary" href="#signup" data-event="paintnsip-cafecito">Sign up</a></div>
+        </div>
+      </article>
+      <article class="card" data-type="community">
+        <div class="ph" role="img" aria-label="Event photo">Event photo</div>
+        <div class="card-body">
+          <span class="card-date">January &middot; TBD</span>
+          <h3>January event</h3>
+          <p>Next month&rsquo;s event goes here.</p>
+          <div class="card-actions"><span>&mdash;</span><a class="btn btn-primary" href="#signup" data-event="january">Sign up</a></div>
+        </div>
+      </article>
+      <article class="card" data-type="classes">
+        <div class="ph" role="img" aria-label="Event photo">Event photo</div>
+        <div class="card-body">
+          <span class="card-date">January &middot; TBD</span>
+          <h3>Partner class</h3>
+          <p>A class hosted by a local small business.</p>
+          <div class="card-actions"><span>&mdash;</span><a class="btn btn-primary" href="#signup" data-event="partner-class">Sign up</a></div>
+        </div>
+      </article>
+      <article class="card" data-type="music community">
+        <div class="ph" role="img" aria-label="Event photo">Event photo</div>
+        <div class="card-body">
+          <span class="card-date">January &middot; TBD</span>
+          <h3>Community night</h3>
+          <p>Open mic, game night, or pop-up market.</p>
+          <div class="card-actions"><span>&mdash;</span><a class="btn btn-primary" href="#signup" data-event="community-night">Sign up</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-white" id="signup">
+  <div class="wrap split" style="align-items:start">
+    <div class="stack">
+      <span class="eyebrow">RSVP</span>
+      <h2>Save your spot</h2>
+      <p class="lead">Pick an event and tell us who&rsquo;s coming. We&rsquo;ll send a confirmation and a reminder the day before.</p>
+    </div>
+    <div class="form-card">
+      <form class="form-fields" data-form="event-signup">
+        <div class="field"><label for="event-select">Event</label>
+          <select id="event-select" name="event" required>
+            <option value="">Choose an event</option>
+            <option value="karaoke">Christmas Karaoke Night &middot; Dec 15</option>
+            <option value="paintnsip-cafecito">PaintNSip: Cafecito Edition</option>
+            <option value="paintnsip-kids">PaintNSip: Kids Edition</option>
+            <option value="toy-drive">Community Toy Drive</option>
+            <option value="january">January event</option>
+            <option value="partner-class">Partner class</option>
+            <option value="community-night">Community night</option>
+          </select></div>
+        <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Your name" required></div>
+        <div class="field-row"><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@email.com" required></div><div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="(310) 555-0123"></div></div>
+        <div class="field"><label for="guests">How many people?</label><input id="guests" name="guests" type="number" min="1" max="20" value="1" required></div>
+        <label class="check"><input type="checkbox" name="reminder" checked> Text me a reminder</label>
+        <button class="btn btn-accent" type="submit" style="align-self:flex-start">Reserve my spot</button>
+      </form>
+      <div class="form-success" role="status">You&rsquo;re in! We&rsquo;ll send a confirmation and a reminder the day before.</div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-logo">Gio&rsquo;s Caf&eacute;</div>
+        <p>For our community, by the community.<br>Oaxacan &middot; Women-owned</p>
+      </div>
+      <div>
+        <h4>VISIT</h4>
+        <p>4535 W. Century Blvd<br>Lennox &middot; Inglewood, CA<br><a href="https://maps.google.com/?q=4535+W+Century+Blvd" target="_blank" rel="noopener">Get directions &rarr;</a></p>
+      </div>
+      <div>
+        <h4>HOURS</h4>
+        <p>Mon&ndash;Fri &nbsp;6am&ndash;7pm<br>Sat &nbsp;7am&ndash;6pm<br>Sun &nbsp;Closed</p>
+      </div>
+      <div>
+        <h4>STAY IN THE LOOP</h4>
+        <p>Monthly events, new drinks, and community news.</p>
+        <form class="newsletter form-card" data-form="newsletter" style="background:none;padding:0;gap:8px">
+          <div class="form-fields" style="flex-direction:row;gap:8px">
+            <label class="skip" for="nl-email">Email</label>
+            <input id="nl-email" name="email" type="email" placeholder="Your email" required>
+            <button class="btn btn-accent" type="submit">Join</button>
+          </div>
+          <div class="form-success" role="status">You&rsquo;re on the list. Gracias!</div>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Gio&rsquo;s Caf&eacute;</span>
+      <a href="https://instagram.com/gioscafe.lennox" target="_blank" rel="noopener">Instagram @gioscafe.lennox</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
+</body>
+</html>

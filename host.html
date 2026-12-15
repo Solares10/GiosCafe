@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Host a Class · Gio's Café</title>
+  <meta name="description" content="Small businesses and creators can host paint nights, workshops and pop-ups at Gio's Café.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="index.html">Gio&rsquo;s Caf&eacute;</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu
+    </button>
+    <nav id="site-nav" class="nav-links" aria-label="Main">
+      <a href="menu.html">Menu</a><a href="events.html">Events</a><a href="host.html" aria-current="page">Host a Class</a><a href="story.html">Our Story</a><a href="partners.html">Partners</a><a href="index.html#visit">Visit</a>
+      <a class="btn btn-accent" data-order-link href="#">Order Online</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="section" style="padding-top:clamp(48px,6vw,88px)">
+  <div class="wrap split">
+    <div class="stack">
+      <span class="eyebrow">For small businesses &amp; creators</span>
+      <h1>Host your class at Gio&rsquo;s</h1>
+      <p class="lead">Paint nights, workshops, book clubs, pop-ups. If you&rsquo;re a small business with something to share, our space is yours. We bring the coffee and the community.</p>
+      <div class="btn-row"><a class="btn btn-accent" href="#request">Request the space</a><a class="btn btn-secondary" href="#past">See past classes</a></div>
+    </div>
+    <div class="ph" role="img" aria-label="Photo of a class in session at Gio&rsquo;s" style="aspect-ratio:636/520">Photo of a class in session at Gio&rsquo;s</div>
+  </div>
+</section>
+
+<section class="section bg-white">
+  <div class="wrap">
+    <h2 style="margin-bottom:40px">Why host at Gio&rsquo;s</h2>
+    <!-- TODO: confirm capacity, available hours, and pricing or revenue split -->
+    <div class="grid-3">
+      <div class="tile"><h3>The space</h3><p>Seating for about [X] guests, tables for supplies, and natural light. Available evenings and weekends.</p></div>
+      <div class="tile"><h3>Our community</h3><p>We promote your class to our regulars and 3,400+ Instagram followers.</p></div>
+      <div class="tile"><h3>Coffee included</h3><p>Add drink and pan dulce packages for your guests, made by us and our partner bakeries.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="past">
+  <div class="wrap">
+    <h2 style="margin-bottom:40px">Classes we&rsquo;ve hosted</h2>
+    <div class="grid-3"><div><div class="ph" role="img" aria-label="PaintNSip: Kids Edition photo" style="aspect-ratio:405/300">PaintNSip: Kids Edition photo</div><h4 style="margin:16px 0 4px;font-size:19px">PaintNSip: Kids Edition</h4><p style="color:var(--muted)">Kids painting class</p></div><div><div class="ph" role="img" aria-label="PaintNSip: Cafecito Edition photo" style="aspect-ratio:405/300">PaintNSip: Cafecito Edition photo</div><h4 style="margin:16px 0 4px;font-size:19px">PaintNSip: Cafecito Edition</h4><p style="color:var(--muted)">Adult paint &amp; sip</p></div><div><div class="ph" role="img" aria-label="Your class here photo" style="aspect-ratio:405/300">Your class here photo</div><h4 style="margin:16px 0 4px;font-size:19px">Your class here</h4><p style="color:var(--muted)">Workshops, pop-ups, and more</p></div></div>
+  </div>
+</section>
+
+<section class="section bg-green">
+  <div class="wrap">
+    <h2 style="margin-bottom:48px">How it works</h2>
+    <ol class="steps" style="list-style:none;padding:0;margin:0"><li class="step"><span class="step-num">1</span><h3>Send a request</h3><p>Tell us about your class and the dates that work.</p></li><li class="step"><span class="step-num">2</span><h3>We confirm</h3><p>We reply within [X] days to set the date, setup, and pricing.</p></li><li class="step"><span class="step-num">3</span><h3>We promote</h3><p>Your class goes on our Events page and Instagram.</p></li><li class="step"><span class="step-num">4</span><h3>You host</h3><p>Show up, set up, and teach. We handle the coffee.</p></li></ol>
+  </div>
+</section>
+
+<section class="section bg-white" id="request">
+  <div class="wrap split" style="align-items:start">
+    <div class="stack">
+      <span class="eyebrow">Booking request</span>
+      <h2>Tell us about your class</h2>
+      <p class="lead">No commitment yet. We&rsquo;ll get back to you to talk details.</p>
+    </div>
+    <div class="form-card">
+      <form class="form-fields" data-form="host-request">
+        <div class="field-row"><div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Full name" required></div><div class="field"><label for="business">Business name</label><input id="business" name="business" type="text" placeholder="Business or brand" required></div></div>
+        <div class="field-row"><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@email.com" required></div><div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="(310) 555-0123"></div></div>
+        <div class="field"><label for="link">Instagram or website</label><input id="link" name="link" type="text" placeholder="@yourbusiness"></div>
+        <div class="field"><label for="class-type">Type of class</label>
+          <select id="class-type" name="class_type" required><option value="">Choose one</option><option>Art</option><option>Workshop</option><option>Wellness</option><option>Pop-up</option><option>Other</option></select></div>
+        <div class="field-row"><div class="field"><label for="dates">Preferred dates</label><input id="dates" name="dates" type="text" placeholder="e.g. Jan 18 or Jan 25" required></div><div class="field"><label for="expected">Expected guests</label><input id="expected" name="guests" type="number" min="1" placeholder="e.g. 15" required></div></div>
+        <div class="field"><label for="details">Tell us more</label><textarea id="details" name="details" placeholder="What will guests do, make, or learn?"></textarea></div>
+        <button class="btn btn-accent" type="submit" style="align-self:flex-start">Send request</button>
+      </form>
+      <div class="form-success" role="status">Thanks! We got your request and will reach out within a few days.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap faq">
+    <h2 style="font-size:40px;margin-bottom:12px">Questions</h2>
+    <details><summary>How much does it cost to host?</summary><p>[Answer TBD: flat fee, revenue split, or minimum drink order.]</p></details>
+    <details><summary>Can I bring my own supplies?</summary><p>Yes, and tell us what setup you need.</p></details>
+    <details><summary>Do you help with promotion?</summary><p>We post your class on our Events page and Instagram.</p></details>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-logo">Gio&rsquo;s Caf&eacute;</div>
+        <p>For our community, by the community.<br>Oaxacan &middot; Women-owned</p>
+      </div>
+      <div>
+        <h4>VISIT</h4>
+        <p>4535 W. Century Blvd<br>Lennox &middot; Inglewood, CA<br><a href="https://maps.google.com/?q=4535+W+Century+Blvd" target="_blank" rel="noopener">Get directions &rarr;</a></p>
+      </div>
+      <div>
+        <h4>HOURS</h4>
+        <p>Mon&ndash;Fri &nbsp;6am&ndash;7pm<br>Sat &nbsp;7am&ndash;6pm<br>Sun &nbsp;Closed</p>
+      </div>
+      <div>
+        <h4>STAY IN THE LOOP</h4>
+        <p>Monthly events, new drinks, and community news.</p>
+        <form class="newsletter form-card" data-form="newsletter" style="background:none;padding:0;gap:8px">
+          <div class="form-fields" style="flex-direction:row;gap:8px">
+            <label class="skip" for="nl-email">Email</label>
+            <input id="nl-email" name="email" type="email" placeholder="Your email" required>
+            <button class="btn btn-accent" type="submit">Join</button>
+          </div>
+          <div class="form-success" role="status">You&rsquo;re on the list. Gracias!</div>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Gio&rsquo;s Caf&eacute;</span>
+      <a href="https://instagram.com/gioscafe.lennox" target="_blank" rel="noopener">Instagram @gioscafe.lennox</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
+</body>
+</html>
