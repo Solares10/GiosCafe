@@ -4,12 +4,12 @@
    Change a color here and it updates across every page.
    ========================================================= */
 :root {
-  --green: #2E4A3B;
-  --green-dark: #1F3329;
-  --cream: #F3EBDD;
-  --ink: #1C1C1C;
-  --red: #C8102E;
-  --placeholder: #D8CFBF;
+  --green: #D4D9B2;
+  --green-dark: #A9C0CB;
+  --cream: #3C2415;
+  --ink: #A9C0CB;
+  --red: #A9C0CB;
+  --placeholder: #A9C0CB;
   --white: #FFFFFF;
   --muted: #5B5B55;
 
